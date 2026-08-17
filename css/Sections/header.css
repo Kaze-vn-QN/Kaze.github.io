@@ -1,0 +1,75 @@
+/*Khối header tổng*/
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background-color: rgba(18, 18, 18, 0.5);
+
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+
+  width: 100%;
+  padding: 1.5rem 0;
+
+  border-bottom: solid rgba(255, 255, 255, 0.08);
+}
+
+/*Giới hạn độ rộng header*/
+.header__container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/*style Logo*/
+.header__logo {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.header__nav {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.header__link {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.9rem;
+  position: relative;
+  display: inline-block;
+}
+
+.header__link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 1.5px;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: currentColor;
+  transition: width 0.3s ease;
+}
+
+.header__link:hover::after {
+  width: 100%;
+}
+
+.header_theme-btn {
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 0.2rem o.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+}

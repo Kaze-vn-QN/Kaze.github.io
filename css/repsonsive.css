@@ -1,0 +1,81 @@
+/* ==========================================
+   RESPONSIVE STYLES
+   ========================================== */
+
+/* 1. TABLET & MÀN HÌNH NHỎ (Max-width: 768px) */
+@media (max-width: 768px) {
+  /* Header */
+  .header__container {
+    padding: 0 1.5rem;
+  }
+
+  /* Hero Section */
+  .hero {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .hero__title {
+    font-size: 1.75rem;
+  }
+
+  .hero__subtitle {
+    display: block;
+    margin-top: 0.25rem;
+  }
+
+  .hero__description {
+    font-size: 0.95rem;
+  }
+
+  /* Categories Section */
+  .categories__container {
+    padding: 0 1.5rem;
+  }
+
+  /* Chuyển grid 2 cột thành 1 cột */
+  .categories__grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .categories__subtitle {
+    font-size: 1.4rem;
+  }
+
+  .categories__title {
+    font-size: 1.5rem;
+  }
+
+  /* Đường gạch ngang */
+  .divider {
+    max-width: 90%;
+    margin: 2.5rem auto;
+  }
+}
+
+/* 2. MOBILE (Max-width: 480px) */
+@media (max-width: 480px) {
+  /* Header */
+  .header__nav {
+    gap: 1rem;
+  }
+
+  .header__link {
+    font-size: 0.9rem;
+  }
+
+  /* Hero Section */
+  .hero__title {
+    font-size: 1.5rem;
+  }
+
+  .hero__badge {
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+  }
+
+  /* Categories Section */
+  .category-card__image-box {
+    height: 160px; /* Thu nhỏ chiều cao ảnh bìa card trên điện thoại */
+  }
+}

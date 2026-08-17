@@ -1,0 +1,42 @@
+/* theme.css */
+
+:root {
+  /*Font chữ*/
+  --font-serif: "Newsreader", "Times New Roman", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "Fira Code", "Courier New", monospace;
+
+  /* Kích thước chữ font size*/
+  --font-xs: 0.8rem; /* ~12.8px (Ghi chú nhỏ, Tiếng Nhật) */
+  --font-sm: 0.9rem; /* ~14.4px (Menu, Chữ phụ) */
+  --font-base: 1rem; /* ~16px   (Chữ nội dung chính) */
+  --font-lg: 1.25rem; /* ~20px   (Tiêu đề phụ) */
+  --font-xl: 1.75rem; /* ~28px   (Tên cá nhân, Heading lớn) */
+
+  /* Khoảng cách & Bo góc */
+  --container-width: 680px; /* Chiều rộng chuẩn của khối nội dung */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+}
+
+/* 1. Mặc định là Dark Mode (Giao diện Tối) */
+[data-theme="dark"] {
+  --bg-primary: #191818; /* Màu nền đen nhám matte */
+  --text-primary: #e1e1e1; /* Màu chữ chính (trắng xám dịu mắt) */
+  --text-secondary: #888888; /* Màu chữ phụ (xám mờ cho tiêu đề nhỏ) */
+  --accent-gold: #e2c071; /* Màu vàng kim (dùng cho Tên của em) */
+  --accent-cyan: #55b5db; /* Màu xanh cyan (dùng cho chữ INTRODUCTION) */
+  --accent-link: #78a2e8; /* Màu xanh lam nhẹ cho liên kết email */
+  --border-color: #2a2929; /* Màu đường kẻ phân cách */
+}
+
+/* 2. Light Mode (Giao diện Sáng - khi người dùng bấm đổi theme) */
+[data-theme="light"] {
+  --bg-primary: #fcfbf9; /* Nền trắng kem */
+  --text-primary: #222222; /* Chữ đen tuyền */
+  --text-secondary: #666666; /* Chữ xám */
+  --accent-gold: #9e7318; /* Vàng sẫm */
+  --accent-cyan: #1d7499; /* Xanh sẫm */
+  --accent-link: #2563eb; /* Xanh dương */
+  --border-color: #e5e5e5; /* Đường kẻ xám sáng */
+}

@@ -1,0 +1,50 @@
+/*Khối bao ngoài của hero*/
+.hero {
+  padding: 3.5rem 0 2.5rem 0;
+}
+
+/*Khối container dùng lại độ rộng chuẩn 680px*/
+.hero__container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/*Hero title*/
+.hero__title {
+  font-family: var(--font-serif);
+  font-size: var(--font-xl);
+  font-weight: 700;
+  color: var(--accent-gold);
+  line-height: 1.2;
+  margin-bottom: 0.6rem;
+}
+
+/*Hero subtitle*/
+.hero__subtitle {
+  font-family: var(--font-sans);
+  font-size: var(--font-xs);
+  color: var(--text-secondary);
+  font-weight: 400;
+  margin-left: 0.3rem;
+  letter-spacing: 0.02em;
+}
+
+/*Hero badge*/
+.hero__badge {
+  font-family: var(--font-mono);
+  font-size: var(--font-xs);
+  color: var(--accent-cyan);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+/*Hero description*/
+.hero__description {
+  font-family: var(--font-sans);
+  font-size: var(--font-base);
+  color: var(--text-primary);
+  line-height: 1.7;
+  max-width: 620px;
+}

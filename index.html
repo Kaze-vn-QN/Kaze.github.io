@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kaze | Personal Site</title>
+    <!--link CSS tổng-->
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="icon" href="./assets/Wind.png" />
+  </head>
+  <body>
+    <header class="header">
+      <!--HEADER-->
+      <div class="header__container">
+        <!--Left part-->
+        <a href="#" class="header__logo">&approx;</a>
+
+        <!--Right part-->
+        <nav class="header__nav">
+          <a href="#" class="header__link">Blog</a>
+          <a href="#" class="header__link">CV</a>
+          <button id="theme-toggle" class="header__theme-btn">☀</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO SECTION -->
+      <section class="hero">
+        <div class="hero__container">
+          <!--Name-->
+          <h1 class="hero__title">
+            Kaze <span class="hero__subtitle">(風 / Hoang Hai Long)</span>
+          </h1>
+
+          <!--Chuyên ngành-->
+          <p class="hero__badge">FACULTY OF MATHEMATICS AND COMPUTER SCIENCE</p>
+
+          <!--Đoạn giới thiệu-->
+          <p class="hero__description">
+            Hi there, I’m Hoang Hai Long — you can also call me Kaze! I'm
+            currently an undergraduate student in the Faculty of Mathematics and
+            Computer Science at VNUHCM - University of Science. I built this
+            space to share my journey exploring mathematics and computer
+            science. Hope you enjoy your stay here!
+          </p>
+        </div>
+      </section>
+
+      <hr class="divider" />
+
+      <!-- CATEGORIES'S SECTION -->
+      <section class="categories">
+        <div class="categories__container">
+          <div class="categories__header">
+            <span class="categories__subtitle">A little something...</span>
+            <h2 class="categories__title">My world is opening up</h2>
+          </div>
+          <div class="categories__grid">
+            <!-- Card 1: Math -->
+            <a href="/math" class="category-card">
+              <div class="category-card__image-box">
+                <img
+                  src="./assets/math-cover.png"
+                  alt="Math - Fibonacci Spiral"
+                  class="category-card__img"
+                />
+              </div>
+              <div class="category-card__content">
+                <div class="category-card__icon">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <circle cx="12" cy="12" r="10" />
+                    <circle cx="12" cy="12" r="6" />
+                    <circle cx="12" cy="12" r="2" />
+                  </svg>
+                </div>
+                <h3 class="category-card__name">Math</h3>
+              </div>
+            </a>
+
+            <!-- card 2: Computer science -->
+            <a href="/cs" class="category-card">
+              <div class="category-card__image-box">
+                <img
+                  src="./assets/cs-cover.png"
+                  alt="Computer Science - Network Graph"
+                  class="category-card__img"
+                />
+              </div>
+              <div class="category-card__content">
+                <div class="category-card__icon">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <circle cx="18" cy="5" r="3" />
+                    <circle cx="6" cy="12" r="3" />
+                    <circle cx="18" cy="19" r="3" />
+                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+                  </svg>
+                </div>
+                <h3 class="category-card__name">Computer Science</h3>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__container">
+        <!--Copyright-->
+        <p class="footer__copyright">
+          &copy; 2026 Kaze (Hoang Hai Long). Built with passion for Math & CS.
+        </p>
+
+        <!-- Other links -->
+        <div class="footer__socials">Thêm vào sau!</div>
+      </div>
+    </footer>
+  </body>
+</html>

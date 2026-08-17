@@ -1,0 +1,18 @@
+@import "./theme.css";
+
+@import "./Sections/header.css";
+@import "./Sections/introduction.css";
+@import "./Sections/hero.css";
+@import "./Sections/categories.css";
+@import "./Sections/footer.css";
+@import "./Sections/background.css";
+
+@import "./responsive.css";
+
+.divider {
+  border: none;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.12);
+  max-width: 800px;
+  margin: 3.5rem auto;
+}
